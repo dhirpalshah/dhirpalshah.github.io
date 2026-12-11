@@ -24,3 +24,4 @@ li { margin-bottom: 6px; }
 
 .entry { margin-bottom: 16px; }
 header { display: flow-root; }
+.hidden { color: #fff; user-select: none; -webkit-user-select: none; }
