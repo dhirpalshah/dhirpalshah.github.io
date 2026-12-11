@@ -1,0 +1,28 @@
+body {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 18px;
+  line-height: 1.5;
+  max-width: 680px;
+  margin: 40px auto;
+  padding: 0 20px;
+  color: #111;
+  background: #fff;
+}
+
+h1 { font-size: 28px; font-weight: normal; margin: 0 0 4px; }
+h2 { font-size: 20px; font-weight: normal; margin: 32px 0 8px; border-bottom: 1px solid #ccc; }
+
+nav { margin-bottom: 32px; }
+nav a { margin-right: 16px; }
+
+a { color: #00e; }
+a:visited { color: #551a8b; }
+
+img.photo { float: right; width: 140px; margin: 0 0 16px 24px; }
+
+ul { padding-left: 20px; }
+li { margin-bottom: 6px; }
+
+.muted { color: #555; }
+.entry { margin-bottom: 16px; }
+
