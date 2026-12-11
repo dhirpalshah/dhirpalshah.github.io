@@ -19,8 +19,6 @@ nav a { margin-right: 16px; }
 a, a:visited { color: #00e; text-decoration: none; }
 a:hover { text-decoration: underline; }
 
-img.photo { float: right; width: 140px; margin: 0 0 16px 24px; }
-
 ul { padding-left: 20px; }
 li { margin-bottom: 6px; }
 
