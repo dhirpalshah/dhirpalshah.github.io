@@ -9,20 +9,20 @@ body {
   background: #fff;
 }
 
-h1 { font-size: 28px; font-weight: normal; margin: 0 0 4px; }
-h2 { font-size: 20px; font-weight: normal; margin: 32px 0 8px; border-bottom: 1px solid #ccc; }
+h1, h2 { font-size: 18px; font-weight: bold; }
+h1 { margin: 0; }
+h2 { margin: 32px 0 8px; }
 
 nav { margin-bottom: 32px; }
 nav a { margin-right: 16px; }
 
-a { color: #00e; }
-a:visited { color: #551a8b; }
+a, a:visited { color: #00e; text-decoration: none; }
+a:hover { text-decoration: underline; }
 
 img.photo { float: right; width: 140px; margin: 0 0 16px 24px; }
 
 ul { padding-left: 20px; }
 li { margin-bottom: 6px; }
 
-.muted { color: #555; }
 .entry { margin-bottom: 16px; }
-
+header { display: flow-root; }
